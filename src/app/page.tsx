@@ -255,7 +255,7 @@ export default function Home() {
                 href="/assets/docs/Software_Engineer_Aquib_Shahbaz.pdf"
                 download
               >
-                Download résumé <ArrowDown size={15} />
+                Download resume <ArrowDown size={15} />
               </a>
             </div>
           </div>
