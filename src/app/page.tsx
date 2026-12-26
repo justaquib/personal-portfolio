@@ -252,7 +252,7 @@ export default function Home() {
               </Link>
               <a
                 className="text-link"
-                href="/assets/docs/Aquib_Shahbaz_Resume.pdf"
+                href="/assets/docs/Software_Engineer_Aquib_Shahbaz.pdf"
                 download
               >
                 Download résumé <ArrowDown size={15} />
